@@ -1,0 +1,32 @@
+{
+  "name": "mybrowser",
+  "version": "1.0.0",
+  "description": "A modern desktop browser built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": ["browser", "electron", "desktop"],
+  "author": "tani2013",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^28.0.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.tani2013.mybrowser",
+    "productName": "MyBrowser",
+    "linux": {
+      "target": "AppImage"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    }
+  }
+}
