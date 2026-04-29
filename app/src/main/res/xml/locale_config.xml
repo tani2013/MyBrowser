@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Declares the supported locales so Android 13+ (API 33) shows them in
+    Settings → App language, and so the system can properly honour per-app
+    language preferences set via LocaleManager.
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="sq" />  <!-- Albanian -->
+    <locale android:name="de" />  <!-- German   -->
+</locale-config>

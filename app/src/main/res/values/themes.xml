@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        XML-side theme only used as the window background before Compose draws.
+        NoActionBar avoids a duplicate toolbar; Compose Material3 handles the actual UI.
+    -->
+    <style name="Theme.MyBrowser" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
