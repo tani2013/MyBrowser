@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Albanian (Shqip) — values-sq/strings.xml
+    This is the default language the app starts in on first launch.
+-->
+<resources>
+    <string name="app_name">Kalendar Shumëgjuhësh</string>
+    <string name="add_event">Shto Ngjarje</string>
+    <string name="event_title">Titulli i Ngjarjes</string>
+    <string name="event_description">Përshkrim (fakultativ)</string>
+    <string name="save">Ruaj</string>
+    <string name="cancel">Anulo</string>
+    <string name="delete">Fshi</string>
+    <string name="delete_confirm_title">Fshi ngjarjen?</string>
+    <string name="delete_confirm_body">Fshi &#8220;%1$s&#8221;?</string>
+    <string name="no_events">Nuk ka ngjarje për këtë ditë</string>
+    <string name="language_toggle">Ndrysho Gjuhën</string>
+    <string name="language_albanian">Shqip</string>
+    <string name="language_german">Gjermanisht</string>
+</resources>

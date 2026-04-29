@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    German (Deutsch) — values-de/strings.xml
+-->
+<resources>
+    <string name="app_name">Mehrsprachiger Kalender</string>
+    <string name="add_event">Ereignis hinzufügen</string>
+    <string name="event_title">Ereignistitel</string>
+    <string name="event_description">Beschreibung (optional)</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="delete">Löschen</string>
+    <string name="delete_confirm_title">Ereignis löschen?</string>
+    <string name="delete_confirm_body">&#8222;%1$s&#8220; löschen?</string>
+    <string name="no_events">Keine Ereignisse für diesen Tag</string>
+    <string name="language_toggle">Sprache ändern</string>
+    <string name="language_albanian">Albanisch</string>
+    <string name="language_german">Deutsch</string>
+</resources>

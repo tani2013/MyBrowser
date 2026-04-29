@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Default strings (English fallback).
+    The app actively defaults to Albanian (sq) on first launch, so this file
+    is only used if neither sq nor de matches the device locale.
+-->
+<resources>
+    <string name="app_name">Multilingual Calendar</string>
+    <string name="add_event">Add Event</string>
+    <string name="event_title">Event Title</string>
+    <string name="event_description">Description (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm_title">Delete event?</string>
+    <string name="delete_confirm_body">Delete &#8220;%1$s&#8221;?</string>
+    <string name="no_events">No events for this day</string>
+    <string name="language_toggle">Change Language</string>
+    <string name="language_albanian">Albanian (Shqip)</string>
+    <string name="language_german">German (Deutsch)</string>
+</resources>
